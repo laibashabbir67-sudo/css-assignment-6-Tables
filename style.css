@@ -1,0 +1,26 @@
+h1{
+    color: gold;
+    text-align: center;
+}
+p{
+    color: purple;
+    text-align: center;
+}
+table{
+    border-collapse: collapse;
+    margin: auto;
+    width: 800px;
+}
+td,th{
+    text-align: center;
+    padding: 10px;
+    border: 2px solid green;
+}
+th{
+    background-color: lawngreen;
+}
+footer{
+    color: green;
+    text-align: center;
+    padding: 10px;
+}
